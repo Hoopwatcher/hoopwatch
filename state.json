@@ -42,7 +42,7 @@
   "Topps Chrome Update Basketball \u2014 Jumbo :: Dave & Adam's": {
     "available": false,
     "buy": false,
-    "price": 18.95
+    "price": 59.95
   },
   "Topps Chrome Update Basketball \u2014 Jumbo :: MyExtraCards": {
     "available": false,
@@ -89,7 +89,7 @@
     "Topps Chrome Update Basketball \u2014 Hobby :: Steel City",
     "Topps Chrome Update Basketball \u2014 Jumbo :: Dave & Adam's"
   ],
-  "_heartbeat": "2026-12-03T11:23:00+00:00",
+  "_heartbeat": "2026-12-11T01:26:42+00:00",
   "_last_health": "2026-12-09T18:52:06+00:00",
   "_learned_msrp": {
     "Topps Chrome Black Basketball \u2014 Hobby": 349.99,
@@ -101,11 +101,11 @@
   "_streaks": {
     "Topps Chrome Basketball \u2014 Mega (flagship) :: Target": {
       "fail": 0,
-      "ok": 2004
+      "ok": 2005
     },
     "Topps Chrome Basketball \u2014 Mega (flagship) :: Walmart": {
       "fail": 0,
-      "ok": 2004
+      "ok": 2005
     },
     "Topps Chrome Black Basketball \u2014 Hobby :: Topps (official)": {
       "fail": 0,
@@ -129,39 +129,39 @@
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: Dave & Adam's": {
       "fail": 0,
-      "ok": 270
+      "ok": 271
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: MyExtraCards": {
-      "fail": 4,
+      "fail": 5,
       "ok": 0
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: Topps (official)": {
       "fail": 0,
-      "ok": 980
+      "ok": 981
     },
     "Topps Chrome Update Basketball \u2014 Mega :: Target": {
       "fail": 0,
-      "ok": 2004
+      "ok": 2005
     },
     "Topps Chrome Update Basketball \u2014 Mega :: Walmart": {
       "fail": 0,
-      "ok": 2004
+      "ok": 2005
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Target (blaster)": {
       "fail": 0,
-      "ok": 2004
+      "ok": 2005
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Target (value)": {
       "fail": 0,
-      "ok": 2004
+      "ok": 2005
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Walmart": {
       "fail": 0,
-      "ok": 2004
+      "ok": 2005
     },
     "Topps launch index": {
       "fail": 0,
-      "ok": 980
+      "ok": 981
     }
   }
 }
