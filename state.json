@@ -42,7 +42,7 @@
   "Topps Chrome Update Basketball \u2014 Jumbo :: Dave & Adam's": {
     "available": true,
     "buy": false,
-    "price": 3564.95
+    "price": null
   },
   "Topps Chrome Update Basketball \u2014 Jumbo :: MyExtraCards": {
     "available": false,
@@ -101,11 +101,11 @@
   "_streaks": {
     "Topps Chrome Basketball \u2014 Mega (flagship) :: Target": {
       "fail": 0,
-      "ok": 2014
+      "ok": 2015
     },
     "Topps Chrome Basketball \u2014 Mega (flagship) :: Walmart": {
       "fail": 0,
-      "ok": 2014
+      "ok": 2015
     },
     "Topps Chrome Black Basketball \u2014 Hobby :: Topps (official)": {
       "fail": 0,
@@ -129,39 +129,39 @@
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: Dave & Adam's": {
       "fail": 0,
-      "ok": 280
+      "ok": 281
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: MyExtraCards": {
-      "fail": 1,
+      "fail": 2,
       "ok": 0
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: Topps (official)": {
       "fail": 0,
-      "ok": 990
+      "ok": 991
     },
     "Topps Chrome Update Basketball \u2014 Mega :: Target": {
       "fail": 0,
-      "ok": 2014
+      "ok": 2015
     },
     "Topps Chrome Update Basketball \u2014 Mega :: Walmart": {
       "fail": 0,
-      "ok": 2014
+      "ok": 2015
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Target (blaster)": {
       "fail": 0,
-      "ok": 2014
+      "ok": 2015
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Target (value)": {
       "fail": 0,
-      "ok": 2014
+      "ok": 2015
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Walmart": {
       "fail": 0,
-      "ok": 2014
+      "ok": 2015
     },
     "Topps launch index": {
       "fail": 0,
-      "ok": 990
+      "ok": 991
     }
   }
 }
