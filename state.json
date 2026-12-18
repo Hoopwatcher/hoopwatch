@@ -89,7 +89,7 @@
     "Topps Chrome Update Basketball \u2014 Hobby :: Steel City",
     "Topps Chrome Update Basketball \u2014 Jumbo :: Dave & Adam's"
   ],
-  "_heartbeat": "2026-12-11T01:26:42+00:00",
+  "_heartbeat": "2026-12-18T06:43:45+00:00",
   "_last_health": "2026-12-09T18:52:06+00:00",
   "_learned_msrp": {
     "Topps Chrome Black Basketball \u2014 Hobby": 349.99,
@@ -101,11 +101,11 @@
   "_streaks": {
     "Topps Chrome Basketball \u2014 Mega (flagship) :: Target": {
       "fail": 0,
-      "ok": 2020
+      "ok": 2021
     },
     "Topps Chrome Basketball \u2014 Mega (flagship) :: Walmart": {
       "fail": 0,
-      "ok": 2020
+      "ok": 2021
     },
     "Topps Chrome Black Basketball \u2014 Hobby :: Topps (official)": {
       "fail": 0,
@@ -129,39 +129,39 @@
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: Dave & Adam's": {
       "fail": 0,
-      "ok": 286
+      "ok": 287
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: MyExtraCards": {
-      "fail": 0,
-      "ok": 1
+      "fail": 1,
+      "ok": 0
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: Topps (official)": {
       "fail": 0,
-      "ok": 996
+      "ok": 997
     },
     "Topps Chrome Update Basketball \u2014 Mega :: Target": {
       "fail": 0,
-      "ok": 2020
+      "ok": 2021
     },
     "Topps Chrome Update Basketball \u2014 Mega :: Walmart": {
       "fail": 0,
-      "ok": 2020
+      "ok": 2021
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Target (blaster)": {
       "fail": 0,
-      "ok": 2020
+      "ok": 2021
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Target (value)": {
       "fail": 0,
-      "ok": 2020
+      "ok": 2021
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Walmart": {
       "fail": 0,
-      "ok": 2020
+      "ok": 2021
     },
     "Topps launch index": {
       "fail": 0,
-      "ok": 996
+      "ok": 997
     }
   }
 }
