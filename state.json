@@ -101,11 +101,11 @@
   "_streaks": {
     "Topps Chrome Basketball \u2014 Mega (flagship) :: Target": {
       "fail": 0,
-      "ok": 2043
+      "ok": 2044
     },
     "Topps Chrome Basketball \u2014 Mega (flagship) :: Walmart": {
       "fail": 0,
-      "ok": 2043
+      "ok": 2044
     },
     "Topps Chrome Black Basketball \u2014 Hobby :: Topps (official)": {
       "fail": 0,
@@ -129,39 +129,39 @@
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: Dave & Adam's": {
       "fail": 0,
-      "ok": 309
+      "ok": 310
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: MyExtraCards": {
-      "fail": 10,
+      "fail": 11,
       "ok": 0
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: Topps (official)": {
       "fail": 0,
-      "ok": 1019
+      "ok": 1020
     },
     "Topps Chrome Update Basketball \u2014 Mega :: Target": {
       "fail": 0,
-      "ok": 2043
+      "ok": 2044
     },
     "Topps Chrome Update Basketball \u2014 Mega :: Walmart": {
       "fail": 0,
-      "ok": 2043
+      "ok": 2044
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Target (blaster)": {
       "fail": 0,
-      "ok": 2043
+      "ok": 2044
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Target (value)": {
       "fail": 0,
-      "ok": 2043
+      "ok": 2044
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Walmart": {
       "fail": 0,
-      "ok": 2043
+      "ok": 2044
     },
     "Topps launch index": {
       "fail": 0,
-      "ok": 1019
+      "ok": 1020
     }
   }
 }
