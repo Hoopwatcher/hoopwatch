@@ -90,22 +90,20 @@
     "Topps Chrome Update Basketball \u2014 Jumbo :: Dave & Adam's"
   ],
   "_heartbeat": "2026-12-18T06:43:45+00:00",
-  "_last_health": "2026-12-09T18:52:06+00:00",
+  "_last_health": "2026-12-24T20:53:52+00:00",
   "_learned_msrp": {
     "Topps Chrome Black Basketball \u2014 Hobby": 349.99,
     "Topps Chrome Black Basketball \u2014 Sealed Case": 2799.99
   },
-  "_reported_down": [
-    "Topps Chrome Update Basketball \u2014 Jumbo :: MyExtraCards"
-  ],
+  "_reported_down": [],
   "_streaks": {
     "Topps Chrome Basketball \u2014 Mega (flagship) :: Target": {
       "fail": 0,
-      "ok": 2050
+      "ok": 2051
     },
     "Topps Chrome Basketball \u2014 Mega (flagship) :: Walmart": {
       "fail": 0,
-      "ok": 2050
+      "ok": 2051
     },
     "Topps Chrome Black Basketball \u2014 Hobby :: Topps (official)": {
       "fail": 0,
@@ -129,39 +127,39 @@
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: Dave & Adam's": {
       "fail": 0,
-      "ok": 316
+      "ok": 317
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: MyExtraCards": {
       "fail": 0,
-      "ok": 1
+      "ok": 2
     },
     "Topps Chrome Update Basketball \u2014 Jumbo :: Topps (official)": {
       "fail": 0,
-      "ok": 1026
+      "ok": 1027
     },
     "Topps Chrome Update Basketball \u2014 Mega :: Target": {
       "fail": 0,
-      "ok": 2050
+      "ok": 2051
     },
     "Topps Chrome Update Basketball \u2014 Mega :: Walmart": {
       "fail": 0,
-      "ok": 2050
+      "ok": 2051
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Target (blaster)": {
       "fail": 0,
-      "ok": 2050
+      "ok": 2051
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Target (value)": {
       "fail": 0,
-      "ok": 2050
+      "ok": 2051
     },
     "Topps Chrome Update Basketball \u2014 Value/Blaster :: Walmart": {
       "fail": 0,
-      "ok": 2050
+      "ok": 2051
     },
     "Topps launch index": {
       "fail": 0,
-      "ok": 1026
+      "ok": 1027
     }
   }
 }
